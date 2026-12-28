@@ -6,6 +6,8 @@
 
 **Stack:** Python · FastAPI · YOLOv8 · React · Vite · Docker
 
+**Live demo:** https://construction-detection.vercel.app — webcam and image-upload detection, backend online, per-class counts for People, Hardhats, No Hardhat, Vests, No Vest.
+
 ---
 # PPE Detection — Monorepo
 
