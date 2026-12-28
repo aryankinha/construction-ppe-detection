@@ -1,3 +1,12 @@
+# Construction PPE Detection — computer vision for site safety
+
+**Problem:** Manual PPE checks on construction sites are slow and easy to miss. This system detects personal protective equipment in images/video so violations can be flagged automatically.
+
+**How it works:** React + Vite frontend uploads media → FastAPI service runs YOLOv8 detection → annotated results with bounding boxes and classes return to the UI. Backend deploys to Render (Docker), frontend to Vercel.
+
+**Stack:** Python · FastAPI · YOLOv8 · React · Vite · Docker
+
+---
 # PPE Detection — Monorepo
 
 Two-folder layout:
